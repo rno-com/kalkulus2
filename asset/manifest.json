@@ -1,0 +1,354 @@
+[
+  {
+    "name": "01_cover_luas_x_dan_x2",
+    "slide": 1,
+    "title": "Cover: y = x dan y = x²",
+    "desc": "Daerah tertutup antara y = x dan y = x² dengan titik potong (0, 0) dan (1, 1).",
+    "png": "png/01_cover_luas_x_dan_x2.png",
+    "svg": "svg/01_cover_luas_x_dan_x2.svg"
+  },
+  {
+    "name": "02_riemann_x2_n4",
+    "slide": 2,
+    "title": "Jumlah Riemann y = x² (n = 4)",
+    "desc": "Aproksimasi luas di bawah y = x² pada [0, 1] dengan 4 persegi panjang (titik tengah).",
+    "png": "png/02_riemann_x2_n4.png",
+    "svg": "svg/02_riemann_x2_n4.svg"
+  },
+  {
+    "name": "02_riemann_x2_n10",
+    "slide": 2,
+    "title": "Jumlah Riemann y = x² (n = 10)",
+    "desc": "Aproksimasi luas di bawah y = x² pada [0, 1] dengan 10 persegi panjang (titik tengah).",
+    "png": "png/02_riemann_x2_n10.png",
+    "svg": "svg/02_riemann_x2_n10.svg"
+  },
+  {
+    "name": "02_riemann_x2_n50",
+    "slide": 2,
+    "title": "Jumlah Riemann y = x² (n = 50)",
+    "desc": "Aproksimasi luas di bawah y = x² pada [0, 1] dengan 50 persegi panjang (titik tengah).",
+    "png": "png/02_riemann_x2_n50.png",
+    "svg": "svg/02_riemann_x2_n50.svg"
+  },
+  {
+    "name": "02_riemann_x2_n100",
+    "slide": 2,
+    "title": "Jumlah Riemann y = x² (n = 100)",
+    "desc": "Aproksimasi luas di bawah y = x² pada [0, 1] dengan 100 persegi panjang (titik tengah).",
+    "png": "png/02_riemann_x2_n100.png",
+    "svg": "svg/02_riemann_x2_n100.svg"
+  },
+  {
+    "name": "03a_sumbu_x_positif_1_2",
+    "slide": 3,
+    "title": "Luas di atas sumbu-x (y = x² − 1)",
+    "desc": "Kasus f(x) ≥ 0 pada [1, 2] untuk y = x² − 1 (di atas sumbu-x).",
+    "png": "png/03a_sumbu_x_positif_1_2.png",
+    "svg": "svg/03a_sumbu_x_positif_1_2.svg"
+  },
+  {
+    "name": "03b_sumbu_x_negatif_m1_1",
+    "slide": 3,
+    "title": "Luas di bawah sumbu-x (y = x² − 1)",
+    "desc": "Kasus f(x) ≤ 0 pada [−1, 1] untuk y = x² − 1 (di bawah sumbu-x).",
+    "png": "png/03b_sumbu_x_negatif_m1_1.png",
+    "svg": "svg/03b_sumbu_x_negatif_m1_1.svg"
+  },
+  {
+    "name": "04_contoh_x2m1_soal",
+    "slide": 4,
+    "title": "Contoh y = x² − 1 pada [−2, 2] (soal)",
+    "desc": "Grafik awal y = x² − 1 pada [−2, 2] dengan subregion netral L1, L2, L3.",
+    "png": "png/04_contoh_x2m1_soal.png",
+    "svg": "svg/04_contoh_x2m1_soal.svg"
+  },
+  {
+    "name": "05a_contoh_x2m1_subregion",
+    "slide": 5,
+    "title": "Subregion y = x² − 1 (di atas & di bawah sumbu-x)",
+    "desc": "L1 dan L3 di atas sumbu-x (amber), L2 di bawah sumbu-x (cyan), titik potong (−1, 0) dan (1, 0).",
+    "png": "png/05a_contoh_x2m1_subregion.png",
+    "svg": "svg/05a_contoh_x2m1_subregion.svg"
+  },
+  {
+    "name": "05b_contoh_x2m1_hasil",
+    "slide": 5,
+    "title": "Hasil luas ∫|x² − 1| dx = 4",
+    "desc": "Ketiga subregion lengkap dengan label luas L1 = 4/3, L2 = 4/3, L3 = 4/3.",
+    "png": "png/05b_contoh_x2m1_hasil.png",
+    "svg": "svg/05b_contoh_x2m1_hasil.svg"
+  },
+  {
+    "name": "06_konsep_dua_kurva_dx",
+    "slide": 6,
+    "title": "Konsep luas di antara dua kurva (dx)",
+    "desc": "Irisan vertikal Δx di antara y = f(x) dan y = g(x) pada [a, b] dengan keterangan tinggi f(xᵢ*) − g(xᵢ*).",
+    "png": "png/06_konsep_dua_kurva_dx.png",
+    "svg": "svg/06_konsep_dua_kurva_dx.svg"
+  },
+  {
+    "name": "07a_kurva_atas_bawah_soal",
+    "slide": 7,
+    "title": "Identifikasi kurva atas & bawah (netral)",
+    "desc": "Kurva A: y = x dan B: y = x² netral dengan irisan vertikal di x = 0,5.",
+    "png": "png/07a_kurva_atas_bawah_soal.png",
+    "svg": "svg/07a_kurva_atas_bawah_soal.svg"
+  },
+  {
+    "name": "07b_kurva_atas_bawah_solusi",
+    "slide": 7,
+    "title": "Kurva atas y = x & kurva bawah y = x²",
+    "desc": "Kurva atas y = x (biru) dan kurva bawah y = x² (magenta) dengan irisan vertikal.",
+    "png": "png/07b_kurva_atas_bawah_solusi.png",
+    "svg": "svg/07b_kurva_atas_bawah_solusi.svg"
+  },
+  {
+    "name": "08_titik_potong_x_dan_x2",
+    "slide": 8,
+    "title": "Titik potong y = x dan y = x²",
+    "desc": "Kurva y = x dan y = x² dengan penandaan titik potong (0, 0) dan (1, 1).",
+    "png": "png/08_titik_potong_x_dan_x2.png",
+    "svg": "svg/08_titik_potong_x_dan_x2.svg"
+  },
+  {
+    "name": "09_contoh1_x_dan_x2_lengkap",
+    "slide": 9,
+    "title": "Contoh 1: y = x dan y = x² (L = 1/6)",
+    "desc": "Grafik penyelesaian lengkap: titik potong, batas a = 0 & b = 1, kurva atas/bawah, irisan Δx, dan L = 1/6.",
+    "png": "png/09_contoh1_x_dan_x2_lengkap.png",
+    "svg": "svg/09_contoh1_x_dan_x2_lengkap.svg"
+  },
+  {
+    "name": "10_builder_kesalahan_urutan",
+    "slide": 10,
+    "title": "Ilustrasi kesalahan urutan batas/kurva",
+    "desc": "Visualisasi daerah merah saat batas integrasi salah (−1 ke 1) dan fungsi atas–bawah tertukar.",
+    "png": "png/10_builder_kesalahan_urutan.png",
+    "svg": "svg/10_builder_kesalahan_urutan.svg"
+  },
+  {
+    "name": "11_irisan_ke_luas_n1",
+    "slide": 11,
+    "title": "Dari irisan ke luas total (n = 1)",
+    "desc": "Daerah antara y = x dan y = x² dengan n = 1.",
+    "png": "png/11_irisan_ke_luas_n1.png",
+    "svg": "svg/11_irisan_ke_luas_n1.svg"
+  },
+  {
+    "name": "11_irisan_ke_luas_n10",
+    "slide": 11,
+    "title": "Dari irisan ke luas total (n = 10)",
+    "desc": "Daerah antara y = x dan y = x² dengan n = 10.",
+    "png": "png/11_irisan_ke_luas_n10.png",
+    "svg": "svg/11_irisan_ke_luas_n10.svg"
+  },
+  {
+    "name": "11_irisan_ke_luas_n50",
+    "slide": 11,
+    "title": "Dari irisan ke luas total (n = 50)",
+    "desc": "Daerah antara y = x dan y = x² dengan n = 50.",
+    "png": "png/11_irisan_ke_luas_n50.png",
+    "svg": "svg/11_irisan_ke_luas_n50.svg"
+  },
+  {
+    "name": "11_irisan_ke_luas_n100",
+    "slide": 11,
+    "title": "Dari irisan ke luas total (n = 100)",
+    "desc": "Daerah antara y = x dan y = x² dengan n = 100.",
+    "png": "png/11_irisan_ke_luas_n100.png",
+    "svg": "svg/11_irisan_ke_luas_n100.svg"
+  },
+  {
+    "name": "11_irisan_ke_luas_integral",
+    "slide": 11,
+    "title": "Dari irisan ke luas total (Integral (luas eksak))",
+    "desc": "Daerah antara y = x dan y = x² dengan Integral (luas eksak).",
+    "png": "png/11_irisan_ke_luas_integral.png",
+    "svg": "svg/11_irisan_ke_luas_integral.svg"
+  },
+  {
+    "name": "12a_contoh3_soal",
+    "slide": 12,
+    "title": "Contoh 3: y = x² dan y = 2x − x² (soal)",
+    "desc": "Dua parabola netral sebelum penentuan titik potong dan kurva atas.",
+    "png": "png/12a_contoh3_soal.png",
+    "svg": "svg/12a_contoh3_soal.svg"
+  },
+  {
+    "name": "12b_contoh3_solusi",
+    "slide": 12,
+    "title": "Contoh 3: y = x² dan y = 2x − x² (solusi)",
+    "desc": "Titik potong (0, 0) & (1, 1), y_T = 2x − x², y_B = x², irisan Δx, dan arsiran luas 1/3.",
+    "png": "png/12b_contoh3_solusi.png",
+    "svg": "svg/12b_contoh3_solusi.svg"
+  },
+  {
+    "name": "13a_pembagian_region_kiri",
+    "slide": 13,
+    "title": "Cek batas atas pada 0 ≤ x ≤ 1",
+    "desc": "Irisan vertikal di x = 0,5 memiliki batas atas y = x², dengan garis pemisah x = 1.",
+    "png": "png/13a_pembagian_region_kiri.png",
+    "svg": "svg/13a_pembagian_region_kiri.svg"
+  },
+  {
+    "name": "13b_pembagian_region_kanan",
+    "slide": 13,
+    "title": "Cek batas atas pada 1 ≤ x ≤ 2",
+    "desc": "Irisan vertikal di x = 1,4 berpindah batas atas menjadi y = −x + 2.",
+    "png": "png/13b_pembagian_region_kanan.png",
+    "svg": "svg/13b_pembagian_region_kanan.svg"
+  },
+  {
+    "name": "14_pembagian_region_dx_solusi",
+    "slide": 14,
+    "title": "Pembagian 2 subregion (cara dx, A = 5/6)",
+    "desc": "Daerah I (abu-abu) dan Daerah II (cyan) dengan dua irisan Δx dan luas total A = 5/6.",
+    "png": "png/14_pembagian_region_dx_solusi.png",
+    "svg": "svg/14_pembagian_region_dx_solusi.svg"
+  },
+  {
+    "name": "15a_perbandingan_dx",
+    "slide": 15,
+    "title": "Perbandingan arah irisan: dx (2 integral)",
+    "desc": "Irisan vertikal pada daerah y = x², y = −x + 2, sumbu-x (perlu dibagi di x = 1).",
+    "png": "png/15a_perbandingan_dx.png",
+    "svg": "svg/15a_perbandingan_dx.svg"
+  },
+  {
+    "name": "15b_perbandingan_dy",
+    "slide": 15,
+    "title": "Perbandingan arah irisan: dy (1 integral)",
+    "desc": "Irisan horizontal pada daerah yang sama: kiri x = √y, kanan x = 2 − y (cukup 1 integral).",
+    "png": "png/15b_perbandingan_dy.png",
+    "svg": "svg/15b_perbandingan_dy.svg"
+  },
+  {
+    "name": "16_konsep_irisan_horizontal_dy",
+    "slide": 16,
+    "title": "Konsep luas dengan irisan horizontal (dy)",
+    "desc": "Daerah D antara x = g(y) dan x = f(y) untuk y = c hingga y = d dengan irisan Δy dan panjang f(y) − g(y).",
+    "png": "png/16_konsep_irisan_horizontal_dy.png",
+    "svg": "svg/16_konsep_irisan_horizontal_dy.svg"
+  },
+  {
+    "name": "17_membentuk_xfy_lengkap",
+    "slide": 17,
+    "title": "Membentuk persamaan x = f(y)",
+    "desc": "Pemilihan cabang x = √y (tebal) vs x = −√y (samar), garis x = 2 − y, dan batas c = 0, d = 1.",
+    "png": "png/17_membentuk_xfy_lengkap.png",
+    "svg": "svg/17_membentuk_xfy_lengkap.svg"
+  },
+  {
+    "name": "18_contoh_dy_5per6_lengkap",
+    "slide": 18,
+    "title": "Contoh irisan dy: A = 5/6",
+    "desc": "Kurva x_L = √y dan x_R = 2 − y, batas c = 0 dan d = 1, irisan horizontal Δy, dan hasil A = 5/6.",
+    "png": "png/18_contoh_dy_5per6_lengkap.png",
+    "svg": "svg/18_contoh_dy_5per6_lengkap.svg"
+  },
+  {
+    "name": "19a_contoh4_tanpa_irisan",
+    "slide": 19,
+    "title": "Contoh lanjutan: y = x − 1 & y² = 2x + 6",
+    "desc": "Daerah tertutup antara garis y = x − 1 dan parabola y² = 2x + 6 dengan titik potong (−1, −2) dan (5, 4).",
+    "png": "png/19a_contoh4_tanpa_irisan.png",
+    "svg": "svg/19a_contoh4_tanpa_irisan.svg"
+  },
+  {
+    "name": "19b_contoh4_pratinjau_dx",
+    "slide": 19,
+    "title": "Contoh lanjutan: pratinjau irisan dx",
+    "desc": "Irisan vertikal menunjukkan batas bawah berubah di x = −1 (perlu 2 integral).",
+    "png": "png/19b_contoh4_pratinjau_dx.png",
+    "svg": "svg/19b_contoh4_pratinjau_dx.svg"
+  },
+  {
+    "name": "19c_contoh4_pratinjau_dy",
+    "slide": 19,
+    "title": "Contoh lanjutan: pratinjau irisan dy",
+    "desc": "Irisan horizontal seragam dari parabola (kiri) ke garis (kanan) dalam 1 integral.",
+    "png": "png/19c_contoh4_pratinjau_dy.png",
+    "svg": "svg/19c_contoh4_pratinjau_dy.svg"
+  },
+  {
+    "name": "20_contoh4_transform_xfy",
+    "slide": 20,
+    "title": "Transformasi x_L = ½y² − 3 dan x_R = y + 1",
+    "desc": "Kurva x_L dan x_R ditebalkan lengkap dengan titik potong (−1, −2), (5, 4) dan batas horizontal.",
+    "png": "png/20_contoh4_transform_xfy.png",
+    "svg": "svg/20_contoh4_transform_xfy.svg"
+  },
+  {
+    "name": "21a_contoh4_irisan_dy_brace",
+    "slide": 21,
+    "title": "Contoh lanjutan: irisan dy & hasil A = 18",
+    "desc": "Irisan horizontal Δy dengan panjang x_R − x_L dan hasil luas A = 18.",
+    "png": "png/21a_contoh4_irisan_dy_brace.png",
+    "svg": "svg/21a_contoh4_irisan_dy_brace.svg"
+  },
+  {
+    "name": "21b_contoh4_batas_cd",
+    "slide": 21,
+    "title": "Contoh lanjutan: batas c = −2 & d = 4 (A = 18)",
+    "desc": "Garis batas horizontal c = −2 dan d = 4 dari titik potong dengan hasil A = 18.",
+    "png": "png/21b_contoh4_batas_cd.png",
+    "svg": "svg/21b_contoh4_batas_cd.svg"
+  },
+  {
+    "name": "22_pohon_keputusan_dx_dy",
+    "slide": 22,
+    "title": "Pohon keputusan strategi dx vs dy",
+    "desc": "Diagram alir pemilihan arah irisan vertikal (dx), horizontal (dy), atau pembagian subregion.",
+    "png": "png/22_pohon_keputusan_dx_dy.png",
+    "svg": "-"
+  },
+  {
+    "name": "24a_latihan_solver_soal",
+    "slide": 24,
+    "title": "Latihan solver: y = x² dan y = x + 2 (soal)",
+    "desc": "Kurva netral y = x² dan y = x + 2 sebelum diselesaikan.",
+    "png": "png/24a_latihan_solver_soal.png",
+    "svg": "svg/24a_latihan_solver_soal.svg"
+  },
+  {
+    "name": "24b_latihan_solver_solusi",
+    "slide": 24,
+    "title": "Latihan solver: y = x² dan y = x + 2 (A = 9/2)",
+    "desc": "Penyelesaian lengkap dengan titik potong (−1, 1) & (2, 4), batas x = −1 & x = 2, arsiran, dan A = 9/2.",
+    "png": "png/24b_latihan_solver_solusi.png",
+    "svg": "svg/24b_latihan_solver_solusi.svg"
+  },
+  {
+    "name": "25a_latihan_a_x2m2x",
+    "slide": 25,
+    "title": "Latihan (a): y = x² − 2x pada [0, 3]",
+    "desc": "Daerah di bawah sumbu-x [0, 2] (cyan) dan di atas sumbu-x [2, 3] (amber), luas 8/3.",
+    "png": "png/25a_latihan_a_x2m2x.png",
+    "svg": "svg/25a_latihan_a_x2m2x.svg"
+  },
+  {
+    "name": "25b_latihan_b_2y_my2",
+    "slide": 25,
+    "title": "Latihan (b): x = 2y − y² dan sumbu-y (dy)",
+    "desc": "Kurva x = 2y − y² dengan titik potong (0, 0) & (0, 2), irisan horizontal, dan luas 4/3.",
+    "png": "png/25b_latihan_b_2y_my2.png",
+    "svg": "svg/25b_latihan_b_2y_my2.svg"
+  },
+  {
+    "name": "25c_latihan_c_3mx2_2x",
+    "slide": 25,
+    "title": "Latihan (c): y = 3 − x² dan y = 2x",
+    "desc": "Parabola y = 3 − x² (atas) dan garis y = 2x (bawah), titik potong (−3, −6) & (1, 2), luas 32/3.",
+    "png": "png/25c_latihan_c_3mx2_2x.png",
+    "svg": "svg/25c_latihan_c_3mx2_2x.svg"
+  },
+  {
+    "name": "26_quiz_identifikasi_kurva_PQ",
+    "slide": 26,
+    "title": "Quiz: identifikasi kurva atas (P vs Q)",
+    "desc": "Grafik kuis dengan dua kurva netral berlabel P dan Q untuk identifikasi batas atas.",
+    "png": "png/26_quiz_identifikasi_kurva_PQ.png",
+    "svg": "svg/26_quiz_identifikasi_kurva_PQ.svg"
+  }
+]
